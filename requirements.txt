@@ -1,0 +1,12 @@
+# Python 必须是 3.8（Isaac Gym Preview 4 的扩展只提供 py38 的 .so）
+# 只列出 notebook 第 4 节实际安装、且本实验验证过可用的版本；其余依赖由官方仓库 setup.py 带入。
+#
+# 不在 pip 里安装的部分，需手动准备：
+#   1) torch 需要 cu113 轮子：pip install torch==1.10.0+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html
+#   2) Isaac Gym Preview 4 需从 NVIDIA 开发者网站下载 tar.gz 后 pip install -e python/
+#   3) rapid-locomotion-rl 官方仓库需 git clone 后 pip install -e .
+
+torch==1.10.0+cu113
+numpy==1.23.5
+gym==0.26.2
+params-proto==2.10.2

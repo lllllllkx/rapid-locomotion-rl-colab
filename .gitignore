@@ -1,0 +1,17 @@
+# Isaac Gym 安装包（NVIDIA 许可限制，不随仓库分发）
+IsaacGym_Preview_4_Package.tar.gz
+*.tar.gz
+*.zip
+
+# 官方仓库源码与训练输出（notebook 内 git clone / 运行时生成）
+rapid-locomotion-rl/
+runs/
+results/*.npz
+results/*.png
+!figures/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/

@@ -1,0 +1,96 @@
+{
+  "timestamp_utc": "2026-12-07T09:19:12+00:00",
+  "kernel_python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "repository": "https://github.com/Improbable-AI/rapid-locomotion-rl.git",
+  "commit": "f5143ef940e934849c00284e34caf164d6ce7b6e",
+  "conda_python": "3.8.18",
+  "pytorch": "1.10.0+cu113",
+  "torch_cuda": "11.3",
+  "isaacgym": "Preview 4 (pip install -e /content/isaacgym/python)",
+  "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+  "checkpoint": "/content/rapid-locomotion-rl/runs/rapid-locomotion/example/train/201852.132488/checkpoints/ac_weights_003999.pt",
+  "checkpoint_exists": true,
+  "training_requested": false,
+  "evaluation": {
+    "sprint_student": {
+      "policy": "student",
+      "command": {
+        "vx": 3.9,
+        "wz": 0.0
+      },
+      "steps": 600,
+      "num_envs": 4,
+      "vx": {
+        "mean": 3.8949,
+        "steady": 4.0746,
+        "max": 4.1332,
+        "min": 0.155,
+        "std": 0.6153
+      },
+      "wz": {
+        "mean": -0.1128,
+        "steady": -0.1112,
+        "max": 0.7236,
+        "min": -0.683,
+        "std": 0.1414
+      },
+      "tracking_rmse_vx": 0.1761,
+      "mean_height": 0.2469,
+      "reset_steps": 0
+    },
+    "sprint_teacher": {
+      "policy": "teacher",
+      "command": {
+        "vx": 3.9,
+        "wz": 0.0
+      },
+      "steps": 600,
+      "num_envs": 4,
+      "vx": {
+        "mean": 3.8702,
+        "steady": 4.0679,
+        "max": 4.1125,
+        "min": 0.1599,
+        "std": 0.6321
+      },
+      "wz": {
+        "mean": -0.1357,
+        "steady": -0.1496,
+        "max": 0.873,
+        "min": -0.6366,
+        "std": 0.1481
+      },
+      "tracking_rmse_vx": 0.1687,
+      "mean_height": 0.2551,
+      "reset_steps": 0
+    },
+    "spin_student": {
+      "policy": "student",
+      "command": {
+        "vx": 0.0,
+        "wz": 5.7
+      },
+      "steps": 400,
+      "num_envs": 4,
+      "vx": {
+        "mean": -0.0306,
+        "steady": -0.0533,
+        "max": 0.1577,
+        "min": -0.1037,
+        "std": 0.0439
+      },
+      "wz": {
+        "mean": 5.5193,
+        "steady": 5.6332,
+        "max": 5.8805,
+        "min": -0.1037,
+        "std": 0.6346
+      },
+      "tracking_rmse_vx": 0.0564,
+      "mean_height": 0.2803,
+      "reset_steps": 0
+    }
+  },
+  "_note": "本文件逐字转自 notebook 第 13 节（保存本次运行环境记录）的打印输出，未经任何手工修改。"
+}
