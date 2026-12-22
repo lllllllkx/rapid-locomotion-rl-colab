@@ -7,7 +7,7 @@
 - 解析官方仓库随附的 **outputs.log**（383.1M 环境步、2.58 h 墙钟）；
 - 可选：跑 **20 次迭代的短程训练**，只验证 PPO + RMA 训练链路可执行。
 
-仓库内容 = 1 个带完整输出的 notebook + 从中抽出的 4 个独立脚本 + 2 张结果图 + 运行环境 JSON。**原实验报告（docx/html）与课程材料不在本仓库。**
+
 
 ---
 
@@ -181,17 +181,8 @@ rapid-locomotion-rl-colab/
 └── README.md
 ```
 
-## 十、未收录内容说明
 
-| 未收录 | 原因 |
-|---|---|
-| 实验报告（`Rapid_Locomotion_RL_可视化增强版实验报告.docx`、`rapid-locomotion-rl-report.docx/.html`） | 课程作业文本，按作者要求不公开 |
-| Isaac Gym Preview 4 安装包（`IsaacGym_Preview_4_Package.tar.gz`） | NVIDIA 许可条款限制，需自行从官方下载；且体积远超仓库合理范围 |
-| 官方仓库源码与官方预训练权重 | 属于 [Improbable-AI/rapid-locomotion-rl](https://github.com/Improbable-AI/rapid-locomotion-rl)，notebook 内直接 `git clone`，不重复托管 |
-| `results/*.npz` 原始时序、评测过程截图 | 体积大、与 `figures/` 重复；如需可用 `eval_policy.py --npz` 自行生成 |
-| 短程训练的 checkpoint / 日志 | Colab 运行时重置后已丢失，属过程性产物 |
-
-## 十一、参考文献
+## 十、参考文献
 
 1. Margolis, G. B., Yang, G., Paigwar, K., Chen, T., & Agrawal, P. *Rapid Locomotion via Reinforcement Learning.* RSS, 2022.
 2. Kumar, A., Fu, Z., Pathak, D., & Malik, J. *RMA: Rapid Motor Adaptation for Legged Robots.* RSS, 2021.
